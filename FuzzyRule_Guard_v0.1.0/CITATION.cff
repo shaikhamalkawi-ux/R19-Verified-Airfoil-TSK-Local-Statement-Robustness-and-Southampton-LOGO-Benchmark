@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the authors and the applicable version."
+title: "FuzzyRule Guard"
+type: software
+authors:
+  - family-names: Malkawi
+    given-names: Ghassan
+  - family-names: Alwedyan
+    given-names: Hussien
+  - family-names: Elsayed
+    given-names: Ahmed
+  - family-names: Ibrahim
+    given-names: Abdulwehab A.
+  - family-names: AlShalalfeh
+    given-names: Ashraf
+  - family-names: Manna
+    given-names: Rafiq
+version: "0.1.0"
+repository-code: "https://github.com/shaikhamalkawi-ux/R19-Verified-Airfoil-TSK-Local-Statement-Robustness-and-Southampton-LOGO-Benchmark"
+url: "https://shaikhamalkawi-ux.github.io/R19-Verified-Airfoil-TSK-Local-Statement-Robustness-and-Southampton-LOGO-Benchmark/"
+license: MIT
